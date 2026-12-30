@@ -1,0 +1,14 @@
+TechDetect • PUBLIC EDITION
+
+Open the working app in any modern browser
+https://div68143.github.io/heart-and-home-web/
+
+Repository
+https://github.com/Div68143/heart-and-home-web
+
+GitHub revision
+209fba793b8e783fed531cf1d059491a85b501eb
+
+See README.md for usage and local setup. The workflow is in .github/workflows.
+
+Open studio/index.html to use the analyzer locally.

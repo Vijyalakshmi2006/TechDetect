@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>TechDetect · Project inventory</title
+  ><link rel="stylesheet" href="style.css" />
+  <header><b>TechDetect</b> Local workspace</header>
+  <main>
+    <section>
+      <h1>What's in your web project?</h1>
+      Review declared technologies and build tools using your own package.json.
+      Files stay on your device.
+    </section>
+    <div class="grid">
+      <article>
+        <h2>Project manifest</h2>
+        <label
+          >Select package.json<input
+            id="file"
+            type="file"
+            accept=".json" /></label
+        ><label
+          >Or paste JSON<textarea
+            id="input"
+            rows="10"
+            spellcheck="false"
+          ></textarea>
+        </label>
+        <div class="row">
+          <button id="check">Analyze</button
+          ><button id="sample" class="ghost">Load example</button>
+        </div>
+        <p role="status" id="status"></p>
+      </article>
+      <article>
+        <h2 id="title">Inventory</h2>
+        <p id="counts">Run an analysis to see the results.</p>
+        <div id="groups"></div>
+        <p id="scripts"></p>
+        <button id="export" disabled>Download JSON report</button>
+      </article>
+    </div>
+    <article>
+      <h2>Dependencies</h2>
+      <input type="search" placeholder="Filter packages" id="search" />
+      <div style="overflow: auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Package</th>
+              <th>Declared range</th>
+              <th>Scope</th>
+              <th>Category</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </article>
+    <small
+      >Versions reflect declarations, not installed builds. Categories use a
+      local ruleset. The tool never visits sites or executes project
+      scripts.</small
+    >
+  </main>
+  <script src="inventory.js"></script>
+</html>
